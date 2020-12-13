@@ -2,7 +2,7 @@
 
 This is a replica of the original landing page (README from the course Notebook). 
 
-<img src="./banner.png" alt="banner" style="zoom: 33%;" />
+<img src="./banner.png" alt="banner" style="zoom: 25%;" />
 
 # **HOW WE RUN THIS CLASS**
 
